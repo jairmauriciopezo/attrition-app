@@ -1,0 +1,295 @@
+EmployeeID,Age,TotalWorkingYears,YearsAtCompany,AvgWorkingHours,AbsenceDays,BusinessTravel,EnvironmentSatisfaction,JobSatisfaction,WorkLifeBalance,MaritalStatus,EducationField,Department
+1058,36,15,1,10.671265286261496,11.333333333333334,Travel_Rarely,4,2,3,Married,Technical Degree,Sales
+892,27,7,7,6.0978826320214,11.333333333333334,Travel_Rarely,4,1,3,Divorced,Life Sciences,Research & Development
+460,27,4,2,7.090022900256675,9.0,Travel_Rarely,3,2,3,Married,Other,Research & Development
+923,36,15,4,5.9895552602314295,18.0,Travel_Rarely,1,2,3,Single,Life Sciences,Research & Development
+109,41,8,8,7.594338668811846,15.333333333333334,Travel_Frequently,1,2,3,Single,Medical,Research & Development
+1164,47,14,13,7.2093825283003,10.0,Non-Travel,3,2,1,Married,Medical,Research & Development
+408,47,3,3,8.48888613806146,7.333333333333333,Travel_Rarely,4,4,2,Single,Life Sciences,Research & Development
+1327,34,12,1,6.013415694942698,17.666666666666668,Travel_Rarely,3,2,3,Divorced,Marketing,Sales
+1231,53,31,25,8.019897465112532,12.0,Travel_Rarely,1,4,3,Married,Medical,Research & Development
+1307,32,12,11,7.28118651992757,10.666666666666666,Travel_Rarely,2,3,3,Single,Marketing,Sales
+1211,49,17,9,6.409665994656108,12.333333333333334,Travel_Frequently,4,2,2,Married,Medical,Research & Development
+783,40,16,9,8.010547864853685,9.0,Non-Travel,4,2,3,Divorced,Other,Research & Development
+197,29,8,3,7.407027420573812,18.666666666666668,Travel_Rarely,4,4,4,Divorced,Medical,Research & Development
+1274,38,10,10,6.220390263250958,15.333333333333334,Travel_Frequently,4,4,3,Single,Medical,Research & Development
+931,29,10,10,10.69556293872595,10.666666666666666,Travel_Rarely,1,2,2,Divorced,Medical,Research & Development
+318,54,9,5,8.903718448308995,14.666666666666666,Travel_Rarely,4,1,3,Divorced,Medical,Research & Development
+404,43,4,1,6.593129865008329,11.333333333333334,Travel_Rarely,1,2,4,Divorced,Marketing,Sales
+260,25,4,3,7.689296889587275,9.0,Travel_Rarely,4,2,3,Married,Medical,Research & Development
+617,30,10,10,6.007318227720684,12.333333333333334,Travel_Rarely,3,3,2,Divorced,Marketing,Sales
+1459,33,2,2,6.774930670179582,22.0,Travel_Rarely,3,4,2,Married,Life Sciences,Research & Development
+572,33,6,5,8.97665429632731,8.666666666666666,Travel_Rarely,1,1,3,Single,Life Sciences,Research & Development
+1000,31,10,1,6.202473808164889,15.0,Travel_Rarely,1,3,3,Married,Human Resources,Human Resources
+858,34,1,1,7.408899594755034,16.666666666666668,Travel_Rarely,1,4,1,Single,Life Sciences,Research & Development
+1098,36,12,4,7.310290977108146,13.666666666666666,Travel_Rarely,3,2,1,Married,Technical Degree,Research & Development
+796,57,13,12,7.579710432977955,15.0,Travel_Rarely,2,3,2,Married,Life Sciences,Sales
+396,50,31,31,6.609857872490757,17.666666666666668,Non-Travel,1,1,3,Divorced,Medical,Research & Development
+1265,44,9,4,9.39400950853127,11.0,Travel_Rarely,2,1,2,Divorced,Medical,Research & Development
+178,33,15,7,8.492120681343826,10.333333333333334,Travel_Rarely,2,3,4,Married,Life Sciences,Research & Development
+714,51,29,5,7.485478951155457,18.0,Travel_Rarely,4,2,2,Single,Medical,Research & Development
+79,29,7,7,10.49198297209582,11.333333333333334,Travel_Rarely,2,1,2,Married,Medical,Research & Development
+1152,40,10,10,7.8073987943744605,11.333333333333334,Travel_Frequently,4,3,4,Married,Medical,Research & Development
+902,39,10,9,6.667111317752013,11.666666666666666,Travel_Frequently,1,3,1,Single,Technical Degree,Research & Development
+618,44,20,20,7.607633295144393,7.0,Travel_Rarely,4,4,3,Single,Medical,Research & Development
+827,34,10,10,10.293126187665187,8.666666666666666,Travel_Rarely,4,3,3,Married,Human Resources,Human Resources
+680,39,21,19,8.400054607392285,12.333333333333334,Travel_Rarely,3,2,3,Divorced,Marketing,Sales
+492,52,33,32,6.014961173774448,12.0,Travel_Rarely,1,4,3,Married,Medical,Research & Development
+75,54,20,4,6.101220704581823,16.0,Travel_Frequently,4,3,2,Single,Life Sciences,Research & Development
+1387,45,9,5,8.122737059060215,13.666666666666666,Travel_Rarely,3,1,4,Divorced,Medical,Research & Development
+874,34,8,8,6.00570768066806,15.333333333333334,Travel_Frequently,4,3,2,Married,Life Sciences,Research & Development
+675,29,10,7,8.404277119709347,12.666666666666666,Travel_Rarely,2,3,3,Divorced,Technical Degree,Research & Development
+190,35,15,11,6.004971946006184,15.0,Travel_Rarely,2,3,3,Married,Medical,Research & Development
+843,35,6,5,7.795302463793661,9.666666666666666,Travel_Rarely,2,3,3,Married,Life Sciences,Research & Development
+234,43,10,8,9.109287088195344,10.666666666666666,Travel_Frequently,4,3,3,Divorced,Medical,Sales
+1367,32,9,9,7.902839781057331,8.0,Travel_Frequently,2,4,3,Single,Life Sciences,Sales
+1143,38,7,6,7.992546021107672,14.0,Travel_Frequently,4,2,3,Married,Medical,Research & Development
+1336,51,23,20,6.694590060859755,9.333333333333334,Travel_Rarely,1,3,3,Single,Other,Research & Development
+1236,21,0,0,5.988061773821656,19.666666666666668,Travel_Rarely,3,4,3,Single,Life Sciences,Sales
+1214,49,10,10,6.702859485953904,14.666666666666666,Travel_Frequently,3,2,3,Married,Life Sciences,Sales
+237,34,8,8,8.397631436004147,15.333333333333334,Travel_Rarely,3,3,3,Divorced,Life Sciences,Research & Development
+374,44,10,3,10.98159204755514,4.0,Travel_Rarely,1,4,2,Married,Medical,Research & Development
+1046,47,28,22,10.694402089942278,14.333333333333334,Travel_Rarely,3,2,3,Divorced,Medical,Research & Development
+1359,30,6,5,6.40472262684251,18.0,Travel_Rarely,2,4,3,Single,Medical,Sales
+1453,39,7,3,6.316529583592697,9.666666666666666,Travel_Rarely,3,3,3,Divorced,Life Sciences,Sales
+1100,42,18,13,7.406878852593477,16.333333333333332,Travel_Rarely,3,1,4,Married,Technical Degree,Research & Development
+611,28,6,6,7.170579617328001,15.666666666666666,Travel_Rarely,4,1,3,Married,Technical Degree,Research & Development
+530,55,23,3,6.705956749115413,14.333333333333334,Travel_Frequently,4,2,3,Married,Life Sciences,Research & Development
+451,36,12,7,6.798225261654288,11.666666666666666,Non-Travel,1,4,3,Divorced,Life Sciences,Sales
+165,19,1,1,7.9022893117337665,12.666666666666666,Travel_Rarely,1,4,4,Single,Medical,Research & Development
+588,40,16,1,10.505599625210348,8.333333333333334,Travel_Frequently,3,4,1,Married,Life Sciences,Research & Development
+898,39,11,10,6.889283570543696,19.666666666666668,Travel_Rarely,3,3,3,Divorced,Life Sciences,Sales
+1026,28,5,5,7.384975729241959,13.0,Travel_Rarely,3,4,4,Married,Medical,Sales
+1209,39,9,7,6.006758084119968,11.666666666666666,Travel_Rarely,4,1,3,Married,Medical,Research & Development
+192,39,8,8,7.08151265583917,8.666666666666666,Travel_Frequently,3,3,3,Married,Medical,Research & Development
+1290,45,17,0,8.916026676258625,14.666666666666666,Travel_Rarely,4,1,4,Married,Human Resources,Human Resources
+1470,40,22,21,7.014360070313363,14.333333333333334,Travel_Rarely,1,3,3,Divorced,Medical,Research & Development
+1279,36,6,6,7.215331231492264,16.0,Travel_Frequently,2,2,3,Single,Life Sciences,Research & Development
+62,32,13,13,10.5209670577891,13.0,Travel_Rarely,3,2,3,Married,Life Sciences,Research & Development
+1324,34,9,9,8.19712150475051,14.0,Travel_Frequently,1,3,3,Single,Life Sciences,Human Resources
+1028,46,6,2,6.695447557957247,10.0,Non-Travel,2,2,3,Single,Life Sciences,Research & Development
+851,35,3,3,6.798663149970577,12.0,Travel_Rarely,4,1,3,Single,Life Sciences,Sales
+1451,32,6,4,8.019857675128419,8.0,Travel_Rarely,3,2,3,Married,Life Sciences,Human Resources
+132,37,18,1,9.902478682007782,5.333333333333333,Travel_Rarely,3,2,2,Single,Marketing,Sales
+920,50,19,14,7.793638076241135,8.666666666666666,Travel_Rarely,4,1,3,Divorced,Medical,Research & Development
+1219,59,12,1,10.008731739541124,13.333333333333334,Travel_Rarely,3,1,2,Married,Marketing,Sales
+110,50,20,4,6.909417128808045,10.666666666666666,Travel_Rarely,4,4,3,Single,Medical,Research & Development
+1343,43,18,3,7.987625961710403,11.0,Travel_Frequently,2,3,3,Single,Life Sciences,Sales
+1053,58,23,2,9.599714107865369,8.0,Travel_Frequently,1,3,3,Married,Technical Degree,Research & Development
+221,25,7,7,7.406344301580474,15.333333333333334,Travel_Rarely,2,3,3,Married,Life Sciences,Research & Development
+1334,33,8,7,6.707245110907189,11.333333333333334,Non-Travel,3,2,4,Married,Life Sciences,Sales
+171,47,20,5,7.797490869704638,15.333333333333334,Travel_Rarely,1,4,3,Divorced,Technical Degree,Research & Development
+1254,27,1,1,7.600729527649372,13.333333333333334,Travel_Rarely,4,1,3,Divorced,Marketing,Sales
+728,31,10,10,10.895169980869618,9.0,Travel_Rarely,4,3,2,Married,Life Sciences,Research & Development
+158,34,3,2,6.195525080636645,15.333333333333334,Travel_Frequently,4,3,2,Divorced,Medical,Research & Development
+24,42,20,20,6.803335501254704,16.0,Travel_Rarely,2,3,3,Married,Life Sciences,Research & Development
+1348,36,7,3,6.779922198305336,10.666666666666666,Travel_Rarely,2,2,3,Divorced,Human Resources,Human Resources
+1228,29,10,10,7.997895530238446,17.666666666666668,Travel_Rarely,2,1,3,Divorced,Life Sciences,Research & Development
+476,26,8,8,7.922685724243287,14.0,Travel_Rarely,4,4,3,Married,Marketing,Sales
+759,31,1,1,8.017691312149518,11.0,Travel_Rarely,1,2,4,Single,Technical Degree,Sales
+462,47,9,9,7.999375965756415,8.0,Travel_Rarely,4,4,3,Single,Medical,Sales
+1210,27,6,6,9.303491077362422,16.0,Travel_Rarely,2,2,3,Married,Medical,Research & Development
+175,34,14,7,7.587533809671967,14.0,Travel_Rarely,4,3,3,Divorced,Life Sciences,Sales
+191,40,22,20,7.316605168455587,12.333333333333334,Travel_Rarely,2,3,3,Single,Life Sciences,Research & Development
+905,35,15,13,5.986586507107752,12.333333333333334,Travel_Rarely,4,1,3,Married,Life Sciences,Research & Development
+707,34,10,10,7.235405114716265,15.666666666666666,Travel_Rarely,3,1,4,Single,Life Sciences,Sales
+291,43,7,2,7.103354025551339,16.666666666666668,Travel_Frequently,4,4,3,Married,Life Sciences,Research & Development
+1033,34,11,7,7.892584136271719,19.0,Travel_Frequently,4,1,2,Married,Life Sciences,Research & Development
+1167,35,10,10,8.004260858253561,10.666666666666666,Travel_Rarely,2,3,3,Single,Medical,Research & Development
+225,31,9,3,6.6998155776433554,15.333333333333334,Travel_Rarely,2,1,1,Divorced,Medical,Research & Development
+1434,33,7,3,7.488834169925735,7.666666666666667,Travel_Rarely,3,2,3,Married,Other,Sales
+959,43,10,10,8.092620163428172,14.666666666666666,Travel_Rarely,4,4,3,Married,Life Sciences,Research & Development
+781,48,15,2,7.093791882637629,9.666666666666666,Travel_Rarely,3,1,3,Divorced,Technical Degree,Research & Development
+831,42,4,1,6.5876798165627735,8.0,Travel_Rarely,3,2,3,Married,Life Sciences,Research & Development
+593,32,1,1,6.6040977852508425,13.333333333333334,Non-Travel,3,1,3,Divorced,Other,Research & Development
+1250,35,2,2,7.093667362232623,12.0,Travel_Rarely,4,4,3,Married,Marketing,Sales
+1385,36,13,8,7.403885644978819,14.0,Travel_Frequently,4,2,2,Single,Marketing,Sales
+1446,50,32,7,7.71021373107845,13.0,Travel_Rarely,4,4,2,Divorced,Life Sciences,Research & Development
+679,45,22,0,6.002599972235436,11.0,Travel_Frequently,2,2,3,Single,Medical,Research & Development
+255,27,5,4,6.995735072259467,15.0,Travel_Rarely,1,4,3,Single,Marketing,Sales
+979,36,16,2,10.398654299447076,4.666666666666667,Travel_Rarely,2,1,3,Divorced,Medical,Research & Development
+1115,39,10,10,7.00681056799969,14.333333333333334,Travel_Rarely,1,1,3,Married,Other,Research & Development
+1147,42,20,20,6.59488172833601,18.33333333333333,Non-Travel,4,3,3,Single,Life Sciences,Research & Development
+824,35,11,11,6.194080863609014,14.0,Travel_Rarely,4,2,1,Single,Life Sciences,Research & Development
+953,33,14,14,7.797154557587262,11.666666666666666,Travel_Rarely,2,2,3,Married,Life Sciences,Sales
+48,36,11,9,7.825690205247167,16.0,Non-Travel,2,2,3,Married,Life Sciences,Research & Development
+964,45,25,23,6.310458200723819,15.333333333333334,Non-Travel,3,3,2,Married,Life Sciences,Sales
+700,40,6,4,7.295575738469078,12.333333333333334,Non-Travel,3,3,3,Divorced,Life Sciences,Research & Development
+597,45,7,3,8.793815095814223,11.0,Travel_Rarely,1,3,2,Married,Life Sciences,Research & Development
+469,31,4,4,6.294453437216995,9.0,Travel_Frequently,3,1,3,Married,Technical Degree,Research & Development
+42,51,13,4,7.591025236212277,14.666666666666666,Travel_Rarely,4,2,3,Divorced,Life Sciences,Research & Development
+847,29,5,1,7.787485060847054,15.333333333333334,Travel_Rarely,3,3,2,Married,Life Sciences,Research & Development
+176,46,15,3,9.19827281700983,8.666666666666666,Travel_Rarely,3,4,3,Married,Life Sciences,Research & Development
+575,37,9,6,7.978757842865334,9.333333333333334,Travel_Rarely,3,4,3,Divorced,Life Sciences,Research & Development
+1074,48,29,22,6.099978329572477,12.666666666666666,Travel_Rarely,4,2,3,Married,Life Sciences,Research & Development
+1325,54,23,5,8.098933016728799,15.0,Non-Travel,4,4,3,Single,Life Sciences,Research & Development
+930,38,19,13,7.191422196108422,7.333333333333333,Travel_Frequently,4,4,4,Married,Life Sciences,Research & Development
+25,29,10,10,7.086289663734047,16.333333333333332,Travel_Frequently,2,4,2,Single,Medical,Research & Development
+1224,29,10,9,10.718453380529192,10.666666666666666,Travel_Rarely,4,3,3,Single,Life Sciences,Sales
+311,55,24,5,8.02076072394203,14.666666666666666,Travel_Rarely,4,1,3,Married,Human Resources,Human Resources
+1251,36,6,1,9.10798163435863,16.666666666666668,Travel_Rarely,2,1,4,Married,Life Sciences,Research & Development
+949,26,7,7,7.18123559728179,7.666666666666667,Non-Travel,4,4,3,Single,Medical,Research & Development
+186,22,4,2,6.432436887543808,15.0,Travel_Frequently,3,3,3,Single,Medical,Research & Development
+868,29,6,6,6.810607144840959,12.333333333333334,Travel_Frequently,1,4,4,Divorced,Medical,Research & Development
+520,21,1,1,6.621631470311718,15.666666666666666,Travel_Rarely,3,1,2,Single,Life Sciences,Research & Development
+677,25,2,2,7.996229366645618,13.333333333333334,Travel_Rarely,4,2,2,Single,Life Sciences,Research & Development
+142,31,4,4,7.108976404433018,15.666666666666666,Travel_Rarely,4,1,3,Married,Medical,Research & Development
+1396,50,5,3,6.778132377346019,19.33333333333333,Travel_Rarely,3,3,2,Married,Marketing,Sales
+698,55,23,19,6.607582605565707,16.666666666666668,Travel_Rarely,4,3,3,Married,Technical Degree,Sales
+372,28,6,5,6.308637290148671,16.333333333333332,Travel_Rarely,2,4,3,Divorced,Life Sciences,Research & Development
+1002,30,10,7,6.797660439749397,15.333333333333334,Travel_Rarely,3,3,3,Married,Medical,Research & Development
+952,60,19,1,6.216823930590042,14.0,Travel_Rarely,3,4,4,Divorced,Medical,Sales
+1008,33,11,9,6.715370512681346,10.0,Non-Travel,4,2,2,Divorced,Other,Research & Development
+342,36,8,5,6.600494600555177,14.666666666666666,Travel_Rarely,3,2,3,Married,Life Sciences,Research & Development
+273,27,9,9,6.484096615178639,15.333333333333334,Travel_Rarely,3,1,3,Married,Medical,Research & Development
+308,23,2,2,7.997819906290567,9.0,Travel_Rarely,1,3,3,Single,Life Sciences,Research & Development
+855,38,7,5,7.597478199544752,5.333333333333333,Travel_Rarely,3,2,3,Married,Medical,Research & Development
+115,35,10,1,7.714595124495947,8.333333333333334,Travel_Rarely,3,2,3,Single,Life Sciences,Research & Development
+1241,44,24,22,7.095210787273925,8.333333333333334,Travel_Rarely,1,4,3,Married,Life Sciences,Research & Development
+453,33,10,10,7.910321566386574,16.666666666666668,Non-Travel,4,3,3,Single,Other,Sales
+155,46,19,10,7.597335974484106,13.666666666666666,Travel_Rarely,3,3,2,Divorced,Marketing,Sales
+389,53,28,2,6.389603484192219,18.666666666666668,Travel_Rarely,1,4,3,Married,Life Sciences,Research & Development
+1047,40,15,7,7.231502583296845,13.333333333333334,Travel_Rarely,2,1,3,Divorced,Life Sciences,Research & Development
+1070,46,25,19,7.895052366779102,16.0,Travel_Rarely,1,1,3,Divorced,Life Sciences,Research & Development
+996,33,13,11,7.398762291299026,14.0,Non-Travel,4,2,2,Single,Medical,Research & Development
+231,42,10,10,7.492602425478755,15.0,Travel_Rarely,3,4,3,Married,Life Sciences,Research & Development
+1148,31,13,11,6.104728419354569,15.0,Non-Travel,3,3,4,Married,Life Sciences,Research & Development
+148,25,6,2,6.486056081594833,13.666666666666666,Travel_Rarely,1,1,3,Married,Life Sciences,Research & Development
+1447,33,8,5,10.900270876818071,17.666666666666668,Travel_Rarely,3,4,1,Married,Marketing,Sales
+976,30,10,10,7.296853787654412,20.33333333333333,Travel_Rarely,2,4,2,Married,Marketing,Sales
+495,36,18,17,7.802274224290876,7.666666666666667,Travel_Rarely,3,1,3,Single,Technical Degree,Sales
+1352,30,12,11,10.014965003745424,17.0,Travel_Rarely,3,4,1,Married,Medical,Research & Development
+561,31,3,2,6.604287952024415,16.333333333333332,Travel_Frequently,3,4,3,Married,Life Sciences,Research & Development
+482,27,4,3,7.300321495790516,12.0,Travel_Rarely,1,4,3,Married,Life Sciences,Research & Development
+31,26,5,3,10.118770470480143,10.666666666666666,Travel_Rarely,1,2,3,Divorced,Medical,Research & Development
+878,46,27,26,6.598164395811316,14.333333333333334,Travel_Rarely,4,1,1,Single,Technical Degree,Research & Development
+519,20,2,2,9.1087173526489,12.666666666666666,Travel_Frequently,4,4,3,Single,Marketing,Sales
+1061,29,11,11,7.697886430665715,11.333333333333334,Travel_Frequently,4,4,4,Married,Medical,Research & Development
+750,29,9,8,8.601431102396559,13.666666666666666,Travel_Frequently,3,4,3,Single,Marketing,Sales
+1363,40,20,20,7.00917213566139,15.333333333333334,Travel_Frequently,2,2,3,Divorced,Medical,Research & Development
+7,28,5,0,6.909466784411838,17.0,Travel_Rarely,1,3,1,Single,Medical,Research & Development
+243,32,6,6,9.393190747056908,5.666666666666667,Travel_Rarely,1,4,2,Married,Life Sciences,Research & Development
+1468,25,5,4,7.7072278270363235,10.666666666666666,Travel_Rarely,1,3,3,Married,Life Sciences,Research & Development
+240,44,26,2,8.685599070665916,12.0,Travel_Rarely,4,4,4,Married,Life Sciences,Research & Development
+349,34,6,5,6.894224752642337,13.333333333333334,Travel_Frequently,3,4,3,Single,Life Sciences,Research & Development
+757,31,9,3,7.295236174867504,14.666666666666666,Travel_Rarely,1,2,4,Single,Medical,Research & Development
+399,32,1,1,10.010193668882382,7.0,Travel_Rarely,1,4,1,Single,Medical,Research & Development
+552,28,10,9,6.90334161415788,17.0,Travel_Rarely,4,2,2,Divorced,Human Resources,Human Resources
+695,31,3,3,9.09705257705807,17.666666666666668,Travel_Frequently,4,2,4,Single,Life Sciences,Research & Development
+267,34,9,8,6.794716279093135,15.333333333333334,Travel_Rarely,4,2,4,Single,Medical,Research & Development
+799,28,5,3,6.502457046230281,10.0,Travel_Frequently,1,3,4,Married,Medical,Research & Development
+479,48,27,15,6.513012209219724,20.0,Travel_Rarely,3,3,3,Single,Medical,Sales
+177,31,13,13,6.401005541222332,12.333333333333334,Travel_Rarely,3,2,4,Divorced,Life Sciences,Research & Development
+1220,30,1,1,6.391544598589053,13.0,Travel_Rarely,4,3,3,Divorced,Medical,Research & Development
+1435,37,10,10,10.118863562677632,9.333333333333334,Travel_Frequently,2,4,3,Divorced,Life Sciences,Sales
+238,27,5,4,6.50040985092138,12.333333333333334,Travel_Rarely,3,1,3,Divorced,Life Sciences,Sales
+1054,18,0,0,7.632123731002543,18.33333333333333,Non-Travel,2,3,1,Single,Life Sciences,Research & Development
+1190,36,15,15,7.698312772253158,14.0,Non-Travel,4,4,2,Divorced,Medical,Sales
+1303,40,22,22,7.401335747135577,11.333333333333334,Travel_Frequently,3,2,2,Married,Medical,Research & Development
+226,35,9,3,7.893438648571004,9.333333333333334,Travel_Rarely,1,4,3,Single,Life Sciences,Research & Development
+1078,39,7,2,6.516463951489687,12.666666666666666,Travel_Rarely,4,4,3,Divorced,Technical Degree,Research & Development
+1347,26,8,8,7.900792291844728,11.0,Travel_Rarely,3,3,3,Married,Life Sciences,Research & Development
+1195,50,12,6,7.197717554825691,12.333333333333334,Travel_Frequently,2,3,3,Divorced,Life Sciences,Sales
+244,30,1,1,7.3119391147361315,14.666666666666666,Travel_Frequently,3,3,3,Divorced,Technical Degree,Research & Development
+629,30,12,11,9.187945360619494,11.666666666666666,Travel_Rarely,4,2,3,Married,Marketing,Sales
+120,36,6,2,6.016284616525948,14.0,Travel_Rarely,4,3,3,Married,Life Sciences,Sales
+1037,41,11,3,7.8103783306508285,15.333333333333334,Travel_Rarely,2,2,1,Single,Life Sciences,Research & Development
+564,49,22,9,7.191882296506013,13.333333333333334,Travel_Rarely,4,2,3,Married,Medical,Sales
+1213,41,8,6,8.602371865728978,14.666666666666666,Travel_Rarely,2,4,1,Single,Life Sciences,Research & Development
+1146,39,21,20,6.093061550541975,11.666666666666666,Travel_Rarely,2,1,3,Single,Life Sciences,Research & Development
+804,24,1,1,7.390598206612851,8.0,Non-Travel,4,2,3,Married,Life Sciences,Research & Development
+771,41,7,4,10.503080245889151,10.0,Travel_Rarely,2,3,2,Married,Medical,Research & Development
+614,24,1,1,6.597201908581418,18.666666666666668,Travel_Rarely,4,2,1,Married,Human Resources,Human Resources
+220,50,32,32,6.790475044324154,8.0,Travel_Frequently,1,2,3,Married,Marketing,Sales
+934,31,10,10,7.403569105324156,9.666666666666666,Travel_Rarely,1,4,3,Married,Technical Degree,Research & Development
+549,52,18,8,7.996464270533842,15.666666666666666,Travel_Rarely,2,2,3,Single,Life Sciences,Sales
+18,37,15,5,11.011933853041064,6.0,Non-Travel,1,4,3,Divorced,Medical,Research & Development
+663,34,15,11,6.788301441528692,14.0,Travel_Frequently,3,2,4,Divorced,Medical,Sales
+773,31,13,13,6.697649316754927,15.0,Travel_Rarely,1,4,3,Divorced,Medical,Research & Development
+557,40,21,20,6.005392891460077,10.333333333333334,Travel_Rarely,3,3,4,Single,Life Sciences,Research & Development
+1216,33,8,8,9.499432199094471,11.666666666666666,Travel_Frequently,4,3,3,Married,Medical,Research & Development
+1389,33,4,3,6.807447902332037,12.0,Travel_Rarely,3,4,4,Single,Medical,Research & Development
+131,42,8,5,7.49906233037477,11.333333333333334,Travel_Rarely,2,1,3,Divorced,Medical,Research & Development
+917,25,7,7,6.096399759681751,17.666666666666668,Travel_Frequently,4,3,3,Divorced,Marketing,Sales
+1266,35,10,4,9.512926298113385,13.333333333333334,Non-Travel,3,1,3,Married,Technical Degree,Research & Development
+1077,27,8,7,7.683361961074449,12.333333333333334,Travel_Frequently,4,1,2,Married,Medical,Research & Development
+341,28,5,2,6.223857834485624,14.333333333333334,Travel_Rarely,3,3,2,Single,Medical,Research & Development
+329,24,1,1,6.792880727934702,11.666666666666666,Non-Travel,3,2,3,Divorced,Marketing,Sales
+151,52,31,5,7.304012255724015,10.0,Travel_Rarely,4,4,1,Married,Medical,Research & Development
+1032,38,13,11,7.799976115510831,12.0,Non-Travel,1,2,3,Divorced,Marketing,Sales
+3,32,5,5,7.004571901980732,8.666666666666666,Travel_Frequently,2,2,1,Married,Other,Research & Development
+66,28,5,3,10.720385872553305,10.0,Travel_Rarely,1,4,2,Married,Medical,Research & Development
+763,47,17,6,7.799341264577584,9.333333333333334,Travel_Rarely,1,4,2,Married,Life Sciences,Research & Development
+725,38,4,4,6.404815511079204,14.0,Travel_Frequently,4,3,3,Divorced,Medical,Research & Development
+755,31,1,1,7.292161420579538,12.0,Travel_Frequently,2,3,3,Single,Life Sciences,Sales
+298,29,2,2,7.080504847010384,10.333333333333334,Travel_Rarely,4,2,3,Divorced,Marketing,Sales
+738,43,20,20,9.690574796943244,11.333333333333334,Travel_Rarely,1,3,1,Single,Medical,Research & Development
+772,40,11,8,6.38643031042529,13.333333333333334,Non-Travel,3,3,4,Divorced,Life Sciences,Sales
+481,39,21,21,7.112647879441383,12.0,Travel_Rarely,4,4,3,Married,Life Sciences,Sales
+485,50,8,1,6.201854659652284,15.0,Travel_Rarely,1,4,3,Married,Medical,Sales
+459,41,21,18,7.886867558401467,14.666666666666666,Travel_Frequently,1,3,4,Divorced,Other,Sales
+777,45,24,7,10.49344907747072,13.333333333333334,Travel_Rarely,2,1,3,Divorced,Marketing,Sales
+785,44,7,5,6.59736575595515,20.0,Non-Travel,3,3,3,Single,Life Sciences,Research & Development
+734,32,4,3,10.395115908785373,7.0,Travel_Rarely,3,2,2,Married,Medical,Research & Development
+678,32,10,10,6.811586145381423,19.666666666666668,Travel_Rarely,3,4,4,Married,Other,Research & Development
+1173,38,20,18,8.02308989100491,15.0,Travel_Rarely,2,3,3,Married,Medical,Sales
+99,42,14,1,6.096088239861881,7.666666666666667,Travel_Rarely,1,4,3,Single,Medical,Sales
+141,37,15,13,10.704610619687678,12.666666666666666,Non-Travel,2,3,3,Married,Medical,Research & Development
+963,36,17,13,6.287339177386829,14.333333333333334,Travel_Rarely,3,4,2,Single,Life Sciences,Human Resources
+844,32,12,7,7.2871835398223155,9.0,Travel_Rarely,4,2,3,Married,Medical,Research & Development
+585,28,1,1,10.298186380276016,11.0,Travel_Rarely,3,4,2,Married,Life Sciences,Research & Development
+1116,38,20,20,10.796542805603895,5.0,Travel_Frequently,4,2,3,Divorced,Medical,Research & Development
+1122,27,1,1,6.484821202531664,15.666666666666666,Travel_Frequently,1,2,3,Married,Life Sciences,Sales
+104,40,10,7,8.110484763286175,12.333333333333334,Travel_Rarely,4,3,3,Married,Other,Research & Development
+610,50,32,2,7.200328585288006,13.666666666666666,Travel_Frequently,4,1,3,Married,Life Sciences,Research & Development
+1297,34,5,5,7.985563893971275,13.0,Travel_Rarely,1,2,3,Married,Medical,Research & Development
+245,53,18,14,7.109876855474474,10.0,Travel_Rarely,4,1,4,Single,Other,Research & Development
+650,44,26,22,7.0118836575770045,18.666666666666668,Travel_Rarely,2,2,3,Married,Life Sciences,Research & Development
+658,21,2,2,7.594420984266434,9.0,Travel_Frequently,1,3,1,Single,Medical,Research & Development
+17,21,3,3,6.606076396636784,17.333333333333332,Travel_Rarely,4,3,4,Single,Life Sciences,Research & Development
+11,45,21,20,8.40379082084221,11.0,Travel_Rarely,3,4,3,Married,Medical,Research & Development
+619,20,2,2,6.299276385586648,12.0,Travel_Rarely,3,4,3,Single,Medical,Research & Development
+257,33,10,10,10.399948853108135,11.0,Travel_Frequently,1,1,3,Single,Medical,Research & Development
+696,44,10,3,6.012624380955874,16.333333333333332,Travel_Rarely,1,1,4,Married,Life Sciences,Sales
+633,54,33,5,6.322901072112207,10.333333333333334,Travel_Frequently,4,3,1,Divorced,Medical,Research & Development
+1383,27,6,5,8.9087435305751,12.0,Travel_Rarely,3,2,2,Married,Medical,Research & Development
+1281,35,5,3,6.097599931264294,15.333333333333334,Travel_Frequently,2,1,2,Married,Other,Human Resources
+297,27,9,7,7.495332954697422,10.0,Travel_Rarely,4,1,1,Single,Life Sciences,Research & Development
+956,23,3,3,9.219709064347484,10.0,Travel_Rarely,3,4,3,Divorced,Medical,Research & Development
+669,43,23,21,6.407747969050735,18.666666666666668,Travel_Rarely,4,4,4,Single,Medical,Research & Development
+239,21,3,3,7.198487914209383,15.333333333333334,Travel_Rarely,3,3,3,Single,Life Sciences,Sales
+1411,38,14,1,6.296288709898626,20.33333333333333,Travel_Rarely,4,3,3,Married,Marketing,Sales
+1287,36,5,1,7.192877122055733,15.0,Travel_Rarely,2,4,3,Married,Life Sciences,Research & Development
+1392,38,2,2,7.913051723258381,13.333333333333334,Travel_Rarely,3,4,3,Single,Life Sciences,Sales
+1318,59,30,3,7.2034640734812,15.0,Non-Travel,3,4,3,Married,Life Sciences,Research & Development
+1269,35,9,9,6.4869535580619,17.0,Travel_Frequently,2,1,2,Married,Medical,Research & Development
+1469,42,10,9,9.501260719294864,5.666666666666667,Travel_Rarely,4,1,3,Divorced,Medical,Sales
+168,50,28,27,7.20071323313142,13.333333333333334,Travel_Rarely,2,3,3,Married,Life Sciences,Sales
+1360,41,21,7,7.297271576038702,10.0,Travel_Frequently,4,1,2,Divorced,Medical,Sales
+1259,34,10,9,7.804070380666052,12.333333333333334,Non-Travel,2,3,3,Single,Technical Degree,Research & Development
+1377,27,1,1,10.60197804505226,3.6666666666666665,Non-Travel,3,3,2,Divorced,Life Sciences,Research & Development
+570,28,3,3,10.694823764662791,9.333333333333334,Travel_Frequently,3,3,3,Divorced,Life Sciences,Sales
+854,53,34,33,6.494914214389547,7.0,Travel_Rarely,3,4,3,Married,Life Sciences,Research & Development
+467,24,5,4,6.577187965514857,11.666666666666666,Travel_Rarely,4,3,3,Divorced,Life Sciences,Sales
+347,42,10,9,7.607484406692225,12.0,Travel_Rarely,2,2,2,Married,Medical,Research & Development
+501,59,14,6,8.107130997840217,10.333333333333334,Travel_Rarely,2,4,1,Married,Life Sciences,Research & Development
+784,28,6,5,6.501316154788512,13.333333333333334,Travel_Rarely,4,1,3,Single,Technical Degree,Research & Development
+984,32,10,4,7.612557347905438,6.333333333333333,Travel_Rarely,4,3,1,Married,Technical Degree,Research & Development
+682,32,10,10,6.480001042830082,12.666666666666666,Travel_Rarely,4,3,3,Married,Technical Degree,Research & Development
+752,58,32,9,10.585000583588904,11.666666666666666,Travel_Rarely,4,1,3,Married,Life Sciences,Sales
+480,41,8,2,6.905788998421134,10.0,Travel_Rarely,4,3,3,Single,Life Sciences,Research & Development
+325,40,8,8,6.395182449103161,11.333333333333334,Travel_Frequently,3,2,3,Married,Medical,Research & Development
+1149,54,9,5,10.4923312058966,8.333333333333334,Travel_Rarely,3,1,3,Single,Medical,Research & Development
+832,37,10,10,8.011967163100236,14.333333333333334,Travel_Rarely,1,4,3,Married,Medical,Research & Development
+1450,52,33,33,8.802633756458114,12.333333333333334,Non-Travel,1,3,4,Single,Technical Degree,Research & Development
+1293,30,10,10,9.188162733296975,14.333333333333334,Travel_Rarely,4,4,2,Married,Life Sciences,Sales
+40,35,12,11,7.702218494334215,11.666666666666666,Travel_Rarely,3,2,2,Married,Life Sciences,Sales
+1378,50,21,5,6.230644791832248,10.333333333333334,Travel_Rarely,3,2,3,Single,Life Sciences,Research & Development
+899,40,18,18,7.56706793842957,15.666666666666666,Travel_Rarely,1,3,3,Married,Life Sciences,Research & Development
+803,24,4,0,8.505209989382273,11.333333333333334,Travel_Frequently,2,1,2,Single,Life Sciences,Sales
+823,46,23,13,7.024040521794063,10.333333333333334,Travel_Rarely,3,2,4,Married,Life Sciences,Research & Development
+1271,31,10,7,6.095101722033607,15.0,Travel_Rarely,4,4,2,Divorced,Life Sciences,Sales
+1351,25,6,2,7.800964359021781,12.333333333333334,Travel_Rarely,1,3,3,Married,Medical,Sales
+1239,32,10,10,9.509453759356022,13.0,Travel_Frequently,2,1,3,Single,Medical,Research & Development
+1021,36,15,12,9.510763651044076,10.0,Travel_Rarely,4,1,3,Married,Technical Degree,Research & Development
+285,38,10,1,9.815719156019192,16.333333333333332,Travel_Rarely,3,3,4,Single,Medical,Research & Development
